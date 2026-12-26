@@ -86,6 +86,15 @@ a{
     position: relative;
     padding-left: 10px;
 }
+
+.profile-pic {
+    width: 150px;         /* Adjust size as needed */
+    height: 150px;        /* Keep width and height equal for a clean circle/square */
+    object-fit: cover;    /* Prevents the photo from stretching or squishing */
+    border-radius: 50%;   /* Makes it a circle; remove this line for a square */
+    margin-bottom: 10px;  /* Adds a little breathing room above your name */
+}
+
 footer {
     text-align: center;
     padding: 2rem 1rem;
