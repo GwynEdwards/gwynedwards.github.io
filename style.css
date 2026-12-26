@@ -66,8 +66,9 @@ a{
     padding: 5px;
     font-size: 1.2rem;
     padding-left: 0;
-    width: 100px;
+    width: fit-content; /* Replaces width: 100px so titles don't squish */
 }
+
 /* animations / utilities */
 .section-2 a:hover{
     font-size: 1.3rem;
